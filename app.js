@@ -117,7 +117,7 @@
       icon: 'recycle',
       f: [
         'Recolección de residuos, barrido y limpieza',
-        'Otros servivicios urbanos',
+        'Otros servicios urbanos',
         'Ecología y medio ambiente',
       ],
       c: 'var(--agua)',
